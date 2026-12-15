@@ -1,0 +1,236 @@
+{
+  "ficheiros": [
+    {
+      "ficheiro": "AUDITORIA-EXPORTACAO.md",
+      "bytes": 1557,
+      "sha256": "c4ec440f3a987d73ee216de7099ab9cee78156af1171d3e8612cd29c8241803d"
+    },
+    {
+      "ficheiro": "INDICE.md",
+      "bytes": 1698,
+      "sha256": "a67508a9a63caf6466704870849cc1149c5a0d1ec0873dbe85e4e22070dfc03d"
+    },
+    {
+      "ficheiro": "README.md",
+      "bytes": 2072,
+      "sha256": "6ac92aef5e68e315fc0ccb6a4cc9c859b1702ca38f04fde536de4464cea62b02"
+    },
+    {
+      "ficheiro": "agentes/bote/CONHECIMENTO-ATIVO.md",
+      "bytes": 415422,
+      "sha256": "038225b8856b4d1da2ce81489cfadca18c91e14888b84bf51155e81c360be834"
+    },
+    {
+      "ficheiro": "agentes/bug/CONHECIMENTO-ATIVO.md",
+      "bytes": 490468,
+      "sha256": "651684eacfc7fa227d7db361700743d802ae4e2c54b77ed3f60c754b3abf075e"
+    },
+    {
+      "ficheiro": "agentes/carlo/CONHECIMENTO-ATIVO.md",
+      "bytes": 438002,
+      "sha256": "408c6ce80e5721ab1674762a404e1a2745903abdf368701dfd1e80b786ef3da7"
+    },
+    {
+      "ficheiro": "agentes/corte/CONHECIMENTO-ATIVO.md",
+      "bytes": 135822,
+      "sha256": "15d99b9d64b494d47e7ce03fd9f3575acebb2f2e7ad9fbaec8a70c259988e8af"
+    },
+    {
+      "ficheiro": "agentes/diva/CONHECIMENTO-ATIVO.md",
+      "bytes": 429881,
+      "sha256": "d93b89038599c70b79c8e5a18f5a171310b7ee5e1cc818979f9b88feb2df395b"
+    },
+    {
+      "ficheiro": "agentes/dj/CONHECIMENTO-ATIVO.md",
+      "bytes": 391788,
+      "sha256": "ac595751817bd0f02fd25689679bfcaeafb7b31867bd59fe6cede3cc341cd1eb"
+    },
+    {
+      "ficheiro": "agentes/dolar/CONHECIMENTO-ATIVO.md",
+      "bytes": 400395,
+      "sha256": "996371197f7193f32f4b5c16b2dd8de91f2df6f41e88abcd66d4144c158c6a66"
+    },
+    {
+      "ficheiro": "agentes/glow/CONHECIMENTO-ATIVO.md",
+      "bytes": 436422,
+      "sha256": "213ff78a787eed8408d831dd2301a1ba1eccae8733b1a0ac8499019637466d9e"
+    },
+    {
+      "ficheiro": "agentes/icon/CONHECIMENTO-ATIVO.md",
+      "bytes": 455068,
+      "sha256": "af4b83f07c91189754802767b92a887cb1f4e1ace615abcbe44698df003aa6ee"
+    },
+    {
+      "ficheiro": "agentes/indiana-jones/CONHECIMENTO-ATIVO.md",
+      "bytes": 133044,
+      "sha256": "c0ec8dccf7e0bdb185966ff2b24030769c07d14ca0d357ef3420379f88f02a1e"
+    },
+    {
+      "ficheiro": "agentes/jeff/CONHECIMENTO-ATIVO.md",
+      "bytes": 393222,
+      "sha256": "1847debfd73ffda9cf226c83a160fe60d2a1576ac1c1a84ab3697f6f4f46ffe5"
+    },
+    {
+      "ficheiro": "agentes/kurama/CONHECIMENTO-ATIVO.md",
+      "bytes": 164073,
+      "sha256": "726a697cf3b290a2e664e465af2b4192be9c5f49da411f3c34f6561ffe8401d3"
+    },
+    {
+      "ficheiro": "agentes/lanca/CONHECIMENTO-ATIVO.md",
+      "bytes": 471064,
+      "sha256": "d5eacf48f878a7cdb8e99573308b489cdcb0038ecc2c0b44f95ce5bb812778aa"
+    },
+    {
+      "ficheiro": "agentes/luna/CONHECIMENTO-ATIVO.md",
+      "bytes": 365412,
+      "sha256": "69f3a0477147990d7ab3313ac2fbd0323f594aa41eb1a85a7fec45c6ea487117"
+    },
+    {
+      "ficheiro": "agentes/nico/CONHECIMENTO-ATIVO.md",
+      "bytes": 497617,
+      "sha256": "9a71528ad5dc60e483d1833b8427cf943399ff4e29f1002e127a7aedcaf7d1cb"
+    },
+    {
+      "ficheiro": "agentes/rede/CONHECIMENTO-ATIVO.md",
+      "bytes": 139923,
+      "sha256": "10d0a61360e4bab88cdba12899159b41671eac9a2ad5861dbbbd9a24d23e0843"
+    },
+    {
+      "ficheiro": "agentes/ze/CONHECIMENTO-ATIVO.md",
+      "bytes": 405975,
+      "sha256": "24af2da186309775477b9ed4425726f8f92f89c45ea1b1093fac0ad65bf75102"
+    },
+    {
+      "ficheiro": "conhecimento/CONHECIMENTO-PARTILHADO.md",
+      "bytes": 178419,
+      "sha256": "b58cd9feb2526c816babc3fc61794eb1180114ab1a229f99c8c3d5f52b2f429c"
+    },
+    {
+      "ficheiro": "conhecimento/CONHECIMENTO-RECEBIDO.md",
+      "bytes": 158383,
+      "sha256": "caec9dbe2900c86974230a2ce9550952ab6e86e6eea02e8b02c0e7ca00ae9fcd"
+    },
+    {
+      "ficheiro": "estudio/ESTUDIO.md",
+      "bytes": 48952,
+      "sha256": "581d456ee78f249329c9ec65d8a955ea9b90a377a2fdb6488a9c1b5fe08ad980"
+    },
+    {
+      "ficheiro": "guias/GUIA-CRIAR-PUBLICAR-SERVIDOR.md",
+      "bytes": 2693,
+      "sha256": "bb23febccc48b9bdcb8db45d38a296e54ac0063442351d0db191df0d03d00e7c"
+    },
+    {
+      "ficheiro": "metodo/MODELO-CONHECIMENTO-APLICADO.md",
+      "bytes": 1096,
+      "sha256": "f9f5fcb808e745e0da640f81f3c3ccee007e006a50438e95f94034fd6dff928b"
+    },
+    {
+      "ficheiro": "metodo/MODELO-NAO-INTERFERENCIA.md",
+      "bytes": 2028,
+      "sha256": "e544c59383e8d7e5c3d70669a008115f88bfc5ddcbd697f0f3585e752a140820"
+    },
+    {
+      "ficheiro": "metodo/MODO-DE-FUNCIONAMENTO-ESTUDIO-PRIME.md",
+      "bytes": 19810,
+      "sha256": "e64bb09ebeabe659c03bdffe7d098c31f7f24953d67beecbbc5149d8fe6dec9d"
+    },
+    {
+      "ficheiro": "metodo/PARTILHA-CONHECIMENTO-REFORCADA-2026-12-13.md",
+      "bytes": 5575,
+      "sha256": "e0394f7e28ebebe26d758b4c6bc4a7564234505e6c9da8a70481c3088ccc4616"
+    },
+    {
+      "ficheiro": "metodo/PROCESSO-AUDITORIA-ANTES-PUBLICAR.md",
+      "bytes": 39854,
+      "sha256": "ca9c285a21b6f548c8b4f8d429fdf5ae242bf672352cd825c6d3bd802493b360"
+    },
+    {
+      "ficheiro": "metodo/REGRA-CONHECIMENTO-APLICADO.md",
+      "bytes": 2548,
+      "sha256": "6a8424eaf128d59895eb17a795fac1e1a0d7b5e4ee49c3cb7b7de2b335a4b14f"
+    },
+    {
+      "ficheiro": "metodo/REGRA-NAO-INTERFERENCIA-REGRESSAO.md",
+      "bytes": 6922,
+      "sha256": "425b80d30af6e38ed469cbc8de65ec0e7805574da75453dcd18d943320ea3bfd"
+    },
+    {
+      "ficheiro": "metodo/REGRAS-INQUEBRAVEIS.md",
+      "bytes": 76549,
+      "sha256": "9993dd2ac9af5d73004cbba086f01a58b6a45cd0f06e82a378682adb62a6dc00"
+    },
+    {
+      "ficheiro": "skills/muse-game-studio/SKILL.md",
+      "bytes": 35809,
+      "sha256": "6476a9fdec543f450d2e3bed417814403342fd6a338f757635875cc0a2d58e10"
+    },
+    {
+      "ficheiro": "skills/muse-game-studio/skills/creator-store-security-audit/SKILL.md",
+      "bytes": 2356,
+      "sha256": "6155d6228db3224c29175df149173ec92cb67d8d40b831d19e22fcbfa60ae69b"
+    },
+    {
+      "ficheiro": "skills/muse-game-studio/skills/encode-corrections/SKILL.md",
+      "bytes": 1774,
+      "sha256": "4b5e6d955376ee4b6375e73744bbf430d8dbe16158031db1d752c516dc8a3637"
+    },
+    {
+      "ficheiro": "skills/muse-game-studio/skills/platformer-game-feel/SKILL.md",
+      "bytes": 2734,
+      "sha256": "91ace5bed52ad7e99f1aced561cf63261e3324cc1eb0da4ada195d59b5339caa"
+    },
+    {
+      "ficheiro": "skills/muse-game-studio/skills/roblox-animation/SKILL.md",
+      "bytes": 3204,
+      "sha256": "805a76fc0ecbc87a0b604d20ea9ec8d7adcc30143bc221671039d952e0ad9aea"
+    },
+    {
+      "ficheiro": "skills/muse-game-studio/skills/roblox-audio/SKILL.md",
+      "bytes": 1562,
+      "sha256": "e83c872a427e086c1bd85994c844dc1a2f7689bf58d371a9bead3f10f7e2cd58"
+    },
+    {
+      "ficheiro": "skills/muse-game-studio/skills/roblox-code-review/SKILL.md",
+      "bytes": 1535,
+      "sha256": "24d5bb697ca647a0f535c4eac1332faecf48c034e520e631709fb027ee7cc79e"
+    },
+    {
+      "ficheiro": "skills/muse-game-studio/skills/roblox-input/SKILL.md",
+      "bytes": 1426,
+      "sha256": "1f2e1b92bc5b7bdc37e09d1a2b0616edef785b1484a6e04967157d5a3c3ab012"
+    },
+    {
+      "ficheiro": "skills/muse-game-studio/skills/roblox-luau/SKILL.md",
+      "bytes": 1938,
+      "sha256": "e2c9dc17a1803fd5ffc521d091b49d44a2e28cf00a3e587269644d47075ce0ae"
+    },
+    {
+      "ficheiro": "skills/muse-game-studio/skills/roblox-performance/SKILL.md",
+      "bytes": 1319,
+      "sha256": "104df914d04a1295e1f0d39fcd9ec9d0fb59d912dcb3e66b24eb13a1b381a150"
+    },
+    {
+      "ficheiro": "skills/muse-game-studio/skills/roblox-testing/SKILL.md",
+      "bytes": 2194,
+      "sha256": "24143914916183bf45b85de44f677e1f55367208f5697b5ccfd1770673bce73e"
+    },
+    {
+      "ficheiro": "skills/muse-game-studio/skills/test-driven-development/SKILL.md",
+      "bytes": 1923,
+      "sha256": "82f4ee62c69c417138ce9ece10844b61760a0f4c4afc960affd3dd30f8351415"
+    },
+    {
+      "ficheiro": "skills/muse-game-studio/skills/verification-before-completion/SKILL.md",
+      "bytes": 2480,
+      "sha256": "c565c7acce3d9c3112faf0a0abb94d8e07c43b36b482f4b62aef2a8aea58bc14"
+    },
+    {
+      "ficheiro": "skills/roblox-version-live-proof-gate/SKILL.md",
+      "bytes": 15309,
+      "sha256": "594d98c00519d51be6117955c23cff2c62af9b1c401d9f0c35d3cdb2c1220f6a"
+    }
+  ],
+  "total_ficheiros": 47,
+  "total_bytes_sem_manifesto": 6787317
+}
